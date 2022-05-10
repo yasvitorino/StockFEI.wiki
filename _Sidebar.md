@@ -1,5 +1,6 @@
 **Stock FEI**
 
+* [HOME](https://github.com/yasvitorino/StockFEI/wiki)
 * [Alunos](https://github.com/yasvitorino/StockFEI/wiki/Alunos)
 
 **Diagramas**

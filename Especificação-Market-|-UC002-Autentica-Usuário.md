@@ -6,7 +6,7 @@
 | Atores | Principal: Cliente|
 | Sumário | Autenticar o usuário dentro do sistema do Market|
 | Complexidade | Média |
-| Pré-Condições | O cliente deverá clicar no link de acesso à uma das seguintes páginas (Perfil Investidor | Criação Ordem de Compra | Criação Ordem de Venda | Relatório de Ativos | Relatório de Posição)|
+| Pré-Condições | O cliente deverá clicar no link de acesso à uma das seguintes páginas (Perfil Investidor,Criação Ordem de Compra,Criação Ordem de Venda,Relatório de Ativos,Relatório de Posição)|
 | Pós-Condições | O sistema faz a validação de acesso do usuário, permitindo o login caso o acesso esteja correto ou solicitando novo preenchimento caso contrário|
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |

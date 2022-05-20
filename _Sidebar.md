@@ -10,6 +10,8 @@
 
 **Especificações**
 * [Especificação Market | UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC001-Abertura-de-Contas)
+* [Especificação Market | UC002 Manutenção de Carteira
+](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC002-Manuten%C3%A7%C3%A3o-de-Carteira)
 
 **Diagramas de Sequência**
 

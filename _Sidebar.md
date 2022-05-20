@@ -16,6 +16,9 @@
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC003-Cria%C3%A7%C3%A3o-Ordem-de-Compra)
 * [Especificação Market | UC004 Criação Ordem de Venda
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC003-Cria%C3%A7%C3%A3o-Ordem-de-Venda)
+* [Especificação Market | UC005 Relatório de Posição
+](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC005-Relat%C3%B3rio-de-Posi%C3%A7%C3%A3o)
+
 
 **Diagramas de Sequência**
 

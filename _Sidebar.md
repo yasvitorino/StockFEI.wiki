@@ -8,6 +8,9 @@
 * [Casos de Uso](https://github.com/yasvitorino/StockFEI/wiki/Casos-de-Uso)
 * [Classes](https://github.com/yasvitorino/StockFEI/wiki/Classes)
 
+**Especificações**
+[Especificações](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC001-Abertura-de-Contas)
+
 **Diagramas de Sequência**
 
 **Diagramas de Atividades**

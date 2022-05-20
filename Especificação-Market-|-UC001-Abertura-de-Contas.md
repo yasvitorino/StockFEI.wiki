@@ -7,7 +7,7 @@
 | Sumário | Realizar Cadastro do Cliente |
 | Complexidade | Baixa |
 | Pré-Condições | O sistema deve exibir um formulário de preenchimento para o usuário|
-| Pós-Condições | O sistema deve armazenar as informações de cadastro no banco de dados |
+| Pós-Condições | O sistema deve armazenar as informações de cadastro no banco de dados|
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 

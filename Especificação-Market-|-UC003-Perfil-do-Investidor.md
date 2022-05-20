@@ -4,7 +4,7 @@
 | ------ | ------ |
 | Identificador | UC003 |
 | Atores | Principal: Cliente|
-| Sumário | Realizar Preenchimento de perfil|
+| Sumário | Realizar Preenchimento de perfil de investidor|
 | Complexidade | Baixa |
 | Pré-Condições | O sistema deve exibir um formulário de preenchimento de perfil para o usuário|
 | Pós-Condições | O sistema deve armazenar as informações de cadastro no banco de dados|

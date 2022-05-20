@@ -18,7 +18,7 @@
 <pre>
 1. Usuário clica no link para preencher o formulário de cadastro. 
 2. Sistema retorna formulário para o usuário.
-3. Usuário preenche o formulário de cadastrp.
+3. Usuário preenche o formulário de cadastro.
 4. Sistema armazena essas informações.
 5. Sistema retorna para o usuário mensagem de conclusão de cadastro. 
 </pre>

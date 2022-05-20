@@ -20,6 +20,8 @@
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC005-Relat%C3%B3rio-de-Posi%C3%A7%C3%A3o)
 * [Especificação Market | UC006 Relatório de Ativos
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC006-Relat%C3%B3rio-de-Ativos)
+* [Especificação Market | UC007 Perfil do Cliente
+](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC007-Perfil-do-Cliente)
 
 
 **Diagramas de Sequência**

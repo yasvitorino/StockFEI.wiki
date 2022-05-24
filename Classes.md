@@ -1,6 +1,6 @@
 ## Diagrama de Classes - DealBroker
 * Feito por [Mateus Queiroz](https://www.github.com/unifmfigueiredo) <br /> <br/>
-![](https://github.com/yasvitorino/StockFEI/blob/main/ClassDiagramDB.drawio.png)
+![](https://github.com/yasvitorino/StockFEI/blob/main/CDiagramDB.drawio.png)
 
 
 ## Diagrama de Classes - Market

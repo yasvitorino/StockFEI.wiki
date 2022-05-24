@@ -8,7 +8,7 @@
 * [Casos de Uso](https://github.com/yasvitorino/StockFEI/wiki/Casos-de-Uso)
 * [Classes](https://github.com/yasvitorino/StockFEI/wiki/Classes)
 
-**Especificações**
+**Especificações Market**
 * [Especificação Market | UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC001-Abertura-de-Contas)
 * [Especificação Market | UC002 Autentica Usuário
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC002-Autentica-Usu%C3%A1rio)
@@ -25,8 +25,17 @@
 * [Especificação Market | UC008 Relatório de Posição
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC005-Relat%C3%B3rio-de-Posi%C3%A7%C3%A3o)
 
-
-
+**Especificações DealBroker**
+* [Especificação DealBroker | UC001 Verificar Conta](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC001-Verificar-Conta)
+* [Especificação DealBroker | UC002 Relatório para Auditoria](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC002-Relat%C3%B3rio-para-Auditoria)
+* [Especificação DealBroker | UC003 Relatório Consolidado](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC003-Relat%C3%B3rio-Consolidado)
+* [Especificação DealBroker | UC004 Pregão](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC004---Preg%C3%A3o)
+* [Especificação DealBroker | UC005 Negociação](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC005-Negocia%C3%A7%C3%A3o)
+* [Especificação DealBroker | UC006 Comprar Ações](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC006-Comprar-A%C3%A7%C3%B5es)
+* [Especificação DealBroker | UC007 Vender Ações](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC007-Vender-A%C3%A7%C3%B5es)
+* [Especificação DealBroker | UC008 Realiza Pagamento](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC008-Realiza-Pagamento)
+* [Especificação DealBroker | UC009 Recebe Ordem de Compra](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC009-Recebe-Ordem-de-Compra)
+* [Especificação DealBroker | UC010 Recebe Ordem de Venda](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC010-Recebe-Ordem-de-Venda)
 
 **Diagramas de Sequência**
 

@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC002 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
-| Pré-Condições ||
-| Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Atores | Principal: Market |
+| Sumário | Relatório que possui as informações dos últimos 10 pregões |
+| Complexidade | Média |
+| Pré-Condições | Coletar as informações que ocorreram nos últimos 10 pregões. |
+| Pós-Condições | Sistema armazenar as informações contidas no relatório |
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

@@ -16,7 +16,11 @@
 
 **Fluxo Principal**
 <pre>
-1.
+1. O cliente busca pela ação desejada.
+2. O sistema exibe o formulário de venda.
+3. O cliente preenche o formulário com as informações necessárias.
+4. O sistema armazena as informações de venda.
+5. O sistema notifica ao cliente. 
 </pre>
 
 **Fluxo Alternativo**
@@ -26,5 +30,7 @@
 
 **Fluxo de Exceção**
 <pre>
+1. O cliente decide não vender nenhuma ação.
+</pre>
 
 </pre>

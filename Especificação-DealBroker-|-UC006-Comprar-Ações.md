@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC006 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
-| Pré-Condições ||
-| Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Atores | Principais: Market |
+| Sumário | Cliente decide comprar uma ação |
+| Complexidade | Média |
+| Pré-Condições | |
+| Pós-Condições | O sistema levar o cliente para o pagamento |
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

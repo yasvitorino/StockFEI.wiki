@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC010 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
+| Atores | Principais: Market |
+| Sumário | Ordens de Venda disponibilizadas a todos os associados |
+| Complexidade | Baixa |
 | Pré-Condições ||
 | Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

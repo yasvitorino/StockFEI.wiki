@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC007 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
+| Atores | Principais: Market |
+| Sumário | Cliente decide vender uma ação |
+| Complexidade | Média |
 | Pré-Condições ||
 | Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

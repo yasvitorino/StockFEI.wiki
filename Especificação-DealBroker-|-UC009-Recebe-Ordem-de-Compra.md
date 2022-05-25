@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC009 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
+| Atores | Principais: Market |
+| Sumário | Ordens de Compra disponibilizadas a todos os associados |
+| Complexidade | Baixa |
 | Pré-Condições ||
 | Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

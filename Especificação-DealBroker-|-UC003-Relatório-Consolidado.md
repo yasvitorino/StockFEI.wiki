@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC003 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
-| Pré-Condições ||
-| Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Atores | Principal: Market |
+| Sumário | Relatório referente a todos os negócios naquele pregão |
+| Complexidade | Média |
+| Pré-Condições | Coletar as informações que ocorrem naquele pregão |
+| Pós-Condições | Sistema armazenar as informações contidas no relatório |
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

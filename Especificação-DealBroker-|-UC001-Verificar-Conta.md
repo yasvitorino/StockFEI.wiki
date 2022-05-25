@@ -16,7 +16,8 @@
 
 **Fluxo Principal**
 <pre>
-1.
+1. Sistema verifica se o usuário tem conta aberta em outra plataforma de negociação.
+2. Sistema permite o cliente comprar ou vender uma ação.
 </pre>
 
 **Fluxo Alternativo**
@@ -26,5 +27,5 @@
 
 **Fluxo de Exceção**
 <pre>
-
+1. Cliente tem conta aberta em outra plataforma de negociação.
 </pre>

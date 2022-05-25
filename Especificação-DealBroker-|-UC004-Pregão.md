@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC004 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
+| Atores | Principais: Market |
+| Sumário | Período em que a bolsa está aberta para operações de compra e venda de investimentos |
+| Complexidade | Média |
 | Pré-Condições ||
 | Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

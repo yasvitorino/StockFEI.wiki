@@ -3,13 +3,13 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC008 |
-| Atores ||
-| Sumário ||
-| Complexidade ||
-| Pré-Condições ||
-| Pós-Condições ||
-| Ponto de Inclusão ||
-| Ponto de Extensão ||
+| Atores | Principais: Market |
+| Sumário | Realizar pagamento da ação |
+| Complexidade | Média |
+| Pré-Condições | O cliente decidir comprar uma ação |
+| Pós-Condições | O sistema armazena as informações de pagamento |
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 

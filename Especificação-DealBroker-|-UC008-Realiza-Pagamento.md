@@ -25,7 +25,6 @@
 8.  O sistema aprova as informações.
 9.  O sistema armazena o pagamento do serviço.
 10. O sistema notifica o cliente de que o pagamento foi realizado com sucesso.
-11. O sistema envia o comprovante ao cliente.
 </pre>
 
 **Fluxo Alternativo**

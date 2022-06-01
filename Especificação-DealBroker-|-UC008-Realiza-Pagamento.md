@@ -16,15 +16,22 @@
 
 **Fluxo Principal**
 <pre>
-1.
+1. O cliente seleciona a opção de pagamento.
+2. O sistema exibe as opções de pagamento.
+3. O cliente escolhe uma opção.
+4. O cliente escolhe preencher novas informações ou usar as informações já cadastradas no sistema.
+6.  O cliente confirma a forma de pagamento desejada.
+7.  O sistema valida as informações.
+8.  O sistema aprova as informações.
+9.  O sistema armazena o pagamento do serviço.
+10. O sistema notifica o cliente de que o pagamento foi realizado com sucesso.
+11. O sistema envia o comprovante ao cliente.
 </pre>
 
 **Fluxo Alternativo**
 <pre>
-
 </pre>
 
 **Fluxo de Exceção**
 <pre>
-
 </pre>

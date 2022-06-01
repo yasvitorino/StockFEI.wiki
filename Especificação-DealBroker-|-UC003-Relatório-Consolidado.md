@@ -16,7 +16,8 @@
 
 **Fluxo Principal**
 <pre>
-1.
+1. Sistema coletar todas as informações que ocorreram naquele pregão.
+2. Sistema armazenar essas informações em um relatório.
 </pre>
 
 **Fluxo Alternativo**

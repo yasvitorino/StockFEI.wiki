@@ -6,7 +6,7 @@
 | Atores | Principais: Market |
 | Sumário | Cliente decide vender uma ação |
 | Complexidade | Média |
-| Pré-Condições ||
+| Pré-Condições | O pregão deve estar em aberto |
 | Pós-Condições ||
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |

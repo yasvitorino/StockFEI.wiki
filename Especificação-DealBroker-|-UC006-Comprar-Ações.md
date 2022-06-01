@@ -6,7 +6,7 @@
 | Atores | Principais: Market |
 | Sumário | Cliente decide comprar uma ação |
 | Complexidade | Média |
-| Pré-Condições | |
+| Pré-Condições | O pregão deve estar aberto |
 | Pós-Condições | O sistema levar o cliente para o pagamento |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |

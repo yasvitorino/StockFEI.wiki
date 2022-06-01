@@ -50,3 +50,4 @@
 * [DS DealBroker | UC010 Recebe Ordem de Venda](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC010-Recebe-Ordem-de-Venda)
 
 **Diagramas de Atividades**
+* [DA DealBroker | UC006 Comprar Ações](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Atividades-DealBroker-%7C-UC006-Comprar-A%C3%A7%C3%B5es)

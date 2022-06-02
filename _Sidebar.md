@@ -22,6 +22,8 @@
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC006-Cria%C3%A7%C3%A3o-Ordem-de-Compra)
 * [Especificação Market | UC007 Criação Ordem de Venda
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC007-Cria%C3%A7%C3%A3o-Ordem-de-Venda)
+* [Especificação Market | UC008 Relatório Pregão
+](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC008-Relat%C3%B3rio-Preg%C3%A3o)
 * [Especificação Market | UC007 Relatório de Ativos
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC006-Relat%C3%B3rio-de-Ativos)
 * [Especificação Market | UC008 Relatório de Posição

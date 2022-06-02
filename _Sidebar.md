@@ -43,6 +43,11 @@
 
 **Diagramas de Sequência Market**
 * [DS Market| UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC001-Verificar-Conta)
+* [DS Market| UC002 Autentica Usuário](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC002-Autentica-Usu%C3%A1rio)
+* [DS Market| UC003 Perfil do Investidor](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC003-Perfil-do-Investidor)
+* [DS Market| UC004 Manutenção de Carteira](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC004-Manuten%C3%A7%C3%A3o-de-Carteira)
+* [DS Market| UC005 Manutenção da Conta Corrente](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC005-Maniten%C3%A7%C3%A3o-Conta-Corrente)
+
 
 **Diagramas de Sequência**
 * [DS DealBroker | UC001 Verificar Conta](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC001-Verificar-Conta)

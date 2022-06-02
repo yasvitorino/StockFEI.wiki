@@ -26,8 +26,8 @@
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC008-Relat%C3%B3rio-Preg%C3%A3o)
 * [Especificação Market | UC009 Relatório de Ativos
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC009-Relat%C3%B3rio-de-Ativos)
-* [Especificação Market | UC008 Relatório de Posição
-](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC005-Relat%C3%B3rio-de-Posi%C3%A7%C3%A3o)
+* [Especificação Market | UC010 Relatório de Posição
+](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC010-Relat%C3%B3rio-de-Posi%C3%A7%C3%A3o)
 
 **Especificações DealBroker**
 * [Especificação DealBroker | UC001 Verificar Conta](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC001-Verificar-Conta)

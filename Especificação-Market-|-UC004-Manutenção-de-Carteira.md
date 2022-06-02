@@ -4,11 +4,11 @@
 | ------ | ------ |
 | Identificador | UC002 |
 | Atores | Principal: Cliente|
-| Sumário | Autenticar o usuário dentro do sistema do Market|
+| Sumário | Atualizar a carteira de investimento do cliente|
 | Complexidade | Média |
-| Pré-Condições | O cliente deverá clicar no link de acesso à uma das seguintes páginas (Perfil Investidor,Criação Ordem de Compra,Criação Ordem de Venda,Relatório de Ativos,Relatório de Posição)|
-| Pós-Condições | O sistema faz a validação de acesso do usuário, permitindo o login caso o acesso esteja correto ou solicitando novo preenchimento caso contrário|
-| Ponto de Inclusão | Não há |
+| Pré-Condições | O cliente deve ter participado de algum pregão onde o mesmo comprou ou vendeu alguma ação)|
+| Pós-Condições | A carteira é atualizada com as ações pertencentes ao cliente|
+| Ponto de Inclusão | UC002 - Autentica Usuário |
 | Ponto de Extensão | Não há |
 
 --------------------------
@@ -16,17 +16,20 @@
 
 **Fluxo Principal**
 <pre>
-1.Cliente solicita acesso em uma página que necessita de autenticação de login.
-2.Cliente preenche as informações de login corretamente.
-3.O sistema faz a validação de acesso do cliente.
-4.O sistema libera o cliente para entrar na página solicitada.
+1.Após o fechamento de cada pregão o sistema verifica quais ordens de compra e venda emitidas pelo cliente foram realizadas com sucesso.
+2.Sistema verifica se alguma ação pertencente ao cliente foi vendida
+3.Sistema verifica se o cliente comprou uma nova ação
+4.O sistema salva as atualizações
 </pre>
 
 **Fluxo Alternativo**
 <pre>
-2b. O cliente digita os dados do login errado. 
-2b1. O sistema exibe uma mensagem de erro de autenticação.
-2b2. O sistema solicita que o cliente insira novamente os dados de login.
+2b. Alguma ação foi vendida
+2b1. O sistema retira a ação da carteira do cliente
+</pre>
+<pre>
+3b. Alguma ação foi comprada
+3b1. O sistema adiciona a ação na carteira do cliente
 </pre>
 
 **Fluxo de Exceção**

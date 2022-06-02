@@ -41,6 +41,8 @@
 * [Especificação DealBroker | UC009 Recebe Ordem de Compra](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC009-Recebe-Ordem-de-Compra)
 * [Especificação DealBroker | UC010 Recebe Ordem de Venda](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC010-Recebe-Ordem-de-Venda)
 
+**Diagramas de Sequência Market**
+
 **Diagramas de Sequência**
 * [DS DealBroker | UC001 Verificar Conta](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC001-Verificar-Conta)
 * [DS DealBroker | UC002 Relatório para Auditoria](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC002-Relat%C3%B3rio-para-Auditoria)

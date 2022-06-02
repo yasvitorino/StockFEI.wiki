@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC002 |
+| Identificador | UC010 |
 | Atores | Principal: Cliente|
 | Sumário | Envia relatório de posição|
 | Complexidade | Média |

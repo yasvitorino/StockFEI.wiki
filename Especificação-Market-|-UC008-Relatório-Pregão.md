@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC005 |
+| Identificador | UC008 |
 | Atores | Principal: Cliente|
 | Sumário | Atualiza Conta Corrente |
 | Complexidade | Baixa |

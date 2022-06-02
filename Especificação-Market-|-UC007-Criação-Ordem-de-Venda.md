@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC001 |
+| Identificador | UC007 |
 | Atores | Principal: Cliente|
 | Sumário | Criação de Ordem de Venda|
 | Complexidade | Baixa |

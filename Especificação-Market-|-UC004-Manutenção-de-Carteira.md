@@ -6,8 +6,7 @@
 | Atores | Principal: Cliente|
 | Sumário | Atualizar a carteira de investimento do cliente|
 | Complexidade | Média |
-| Pré-Condições | O cliente deve ter participado de algum pregão onde o mesmo comprou ou vendeu alguma ação e 
-o sistema deve ter recebido o relatório do pregão|
+| Pré-Condições | O cliente deve ter participado de algum pregão onde o mesmo comprou ou vendeu alguma ação e o sistema deve ter recebido o relatório do pregão|
 | Pós-Condições | A carteira é atualizada com as ações pertencentes ao cliente|
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |

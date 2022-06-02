@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC002 |
+| Identificador | UC009 |
 | Atores | Principal: Cliente|
 | Sumário | Envia relatório de ativos ao cliente|
 | Complexidade | Média |

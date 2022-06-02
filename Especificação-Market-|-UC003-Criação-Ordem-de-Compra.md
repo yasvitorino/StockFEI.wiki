@@ -7,7 +7,7 @@
 | Sumário | Criação de Ordem de Compra |
 | Complexidade | Baixa |
 | Pré-Condições | O sistema deve exibir um formulário de preenchimento para o usuário|
-| Pós-Condições | O sistema deve armazenar as informações e enviar ao DealBroker|
+| Pós-Condições | O sistema deve armazenar as informações e enviar para a DealBroker|
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 

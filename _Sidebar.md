@@ -33,7 +33,7 @@
 * [Especificação DealBroker | UC001 Verificar Conta](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC001-Verificar-Conta)
 * [Especificação DealBroker | UC002 Relatório para Auditoria](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC002-Relat%C3%B3rio-para-Auditoria)
 * [Especificação DealBroker | UC003 Relatório Consolidado](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC003-Relat%C3%B3rio-Consolidado)
-* [Especificação DealBroker | UC004 Pregão](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC004-Preg%C3%A3o)
+* [Especificação DealBroker | UC004 Pregão](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC004-Preg%C3%A3o)
 * [Especificação DealBroker | UC005 Negociação](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC005-Negocia%C3%A7%C3%A3o)
 * [Especificação DealBroker | UC006 Comprar Ações](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC006-Comprar-A%C3%A7%C3%B5es)
 * [Especificação DealBroker | UC007 Vender Ações](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC007-Vender-A%C3%A7%C3%B5es)

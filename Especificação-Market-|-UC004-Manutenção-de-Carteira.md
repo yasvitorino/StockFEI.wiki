@@ -16,7 +16,8 @@
 
 **Fluxo Principal**
 <pre>
-1.Após o fechamento de cada pregão o sistema verifica quais ordens de compra e venda emitidas pelo cliente foram realizadas com sucesso.
+1.Após o fechamento de cada pregão o sistema verifica quais ordens de compra e venda emitidas pelo cliente 
+foram realizadas com sucesso.
 2.Sistema verifica se alguma ação pertencente ao cliente foi vendida
 3.Sistema verifica se o cliente comprou uma nova ação
 4.O sistema salva as atualizações

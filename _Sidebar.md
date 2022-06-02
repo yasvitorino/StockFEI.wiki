@@ -18,8 +18,8 @@
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC004-Manuten%C3%A7%C3%A3o-de-Carteira)
 * [Especificação Market | UC005 Manutenção da Conta Corrente
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC005-Manuten%C3%A7%C3%A3o-da-Conta-Corrente)
-* [Especificação Market | UC005 Criação Ordem de Compra
-](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC003-Cria%C3%A7%C3%A3o-Ordem-de-Compra)
+* [Especificação Market | UC006 Criação Ordem de Compra
+](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC006-Cria%C3%A7%C3%A3o-Ordem-de-Compra)
 * [Especificação Market | UC006 Criação Ordem de Venda
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC003-Cria%C3%A7%C3%A3o-Ordem-de-Venda)
 * [Especificação Market | UC007 Relatório de Ativos

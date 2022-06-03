@@ -16,7 +16,11 @@
 
 **Fluxo Principal**
 <pre>
-1.
+1. Cliente envia a ordem de compra.
+2. Sistema busca a ordem de compra enviada.
+3. Sistema autoriza a compra.
+4. Cliente realiza a compra.
+5. Sistema notifica que a compra foi realizada.
 </pre>
 
 **Fluxo Alternativo**
@@ -26,5 +30,5 @@
 
 **Fluxo de Exceção**
 <pre>
-
+1. Não há uma Ordem de Compra
 </pre>

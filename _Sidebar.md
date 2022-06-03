@@ -53,7 +53,7 @@
 * [DS Market| UC009 Relatório de Ativos](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC009-Relat%C3%B3rio-de-Ativos)
 * [DS Market| UC010 Relatório de Posição](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC010-Relat%C3%B3rio-de-Posi%C3%A7%C3%A3o)
 
-**Diagramas de Sequência**
+**Diagramas de Sequência DealBroker**
 * [DS DealBroker | UC001 Verificar Conta](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC001-Verificar-Conta)
 * [DS DealBroker | UC002 Relatório para Auditoria](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC002-Relat%C3%B3rio-para-Auditoria)
 * [DS DealBroker | UC003 Relatório Consolidado](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC003-Relat%C3%B3rio-Consolidado)

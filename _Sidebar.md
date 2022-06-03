@@ -9,7 +9,7 @@
 * [Classes](https://github.com/yasvitorino/StockFEI/wiki/Classes)
 
 **Especificações Market**
-* [Especificação Market | UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC001-Abertura-de-Contas)
+* [Especificação Market | UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC001-Abertura-de-Contas)
 * [Especificação Market | UC002 Autentica Usuário
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC002-Autentica-Usu%C3%A1rio)
 * [Especificação Market | UC003 Perfil do Investidor

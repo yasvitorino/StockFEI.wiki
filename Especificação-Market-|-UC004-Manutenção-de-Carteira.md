@@ -20,7 +20,7 @@
 foram realizadas com sucesso.
 2.Sistema verifica se alguma ação pertencente ao cliente foi vendida
 3.Sistema verifica se o cliente comprou uma nova ação
-4.O sistema salva as atualizações
+4.O sistema salva as atualizações na carteira
 </pre>
 
 **Fluxo Alternativo**

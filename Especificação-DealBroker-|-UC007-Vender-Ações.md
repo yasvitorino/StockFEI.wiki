@@ -7,7 +7,7 @@
 | Sumário | Cliente decide vender uma ação |
 | Complexidade | Média |
 | Pré-Condições | O pregão deve estar em aberto |
-| Pós-Condições ||
+| Pós-Condições | O sistema notifica que a venda foi realizada |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 

@@ -1,1 +1,2 @@
-**Feito por [Mateus Queiroz](https://github.com/unifmfigueiredo)**
+* Feito por [Mateus Queiroz](https://www.github.com/unifmfigueiredo) <br /><br />
+![](https://github.com/yasvitorino/StockFEI/blob/main/DSRConsolidado.drawio.png)

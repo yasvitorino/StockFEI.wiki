@@ -6,8 +6,8 @@
 | Atores | Principais: Market |
 | Sumário | Ordens de Compra disponibilizadas a todos os associados |
 | Complexidade | Baixa |
-| Pré-Condições ||
-| Pós-Condições ||
+| Pré-Condições | Receber as informações vindas do Market |
+| Pós-Condições | Realizar o pagamento |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 
@@ -30,5 +30,5 @@
 
 **Fluxo de Exceção**
 <pre>
-1. Não há uma Ordem de Compra
+1. Não há uma ordem de compra.
 </pre>

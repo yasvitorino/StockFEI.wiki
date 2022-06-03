@@ -6,8 +6,8 @@
 | Atores | Principais: Market |
 | Sumário | Ordens de Venda disponibilizadas a todos os associados |
 | Complexidade | Baixa |
-| Pré-Condições ||
-| Pós-Condições ||
+| Pré-Condições | Receber as informações vinda do Market |
+| Pós-Condições | Notificar que a venda foi realizada |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 
@@ -30,5 +30,5 @@
 
 **Fluxo de Exceção**
 <pre>
-1. Não há uma Ordem de Venda
+1. Não há uma ordem de venda.
 </pre>

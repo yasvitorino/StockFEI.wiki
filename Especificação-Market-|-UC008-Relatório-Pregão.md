@@ -16,7 +16,7 @@
 
 **Fluxo Principal**
 <pre>
-1. Após o fechamento de cada pregão a DealBroker envia um relatório consolidado de todas as negociações relaizadas.
+1. Após o fechamento de cada pregão a DealBroker envia um relatório consolidado de todas as negociações realizadas.
 2. Sistema separa a informação do pregão por investidor.
 3. Sistema disponibiliza relatório de pregão.
 4. Sistema faz a atualização da carteira do cliente e dos relatórios de ativos e de posição, respectivamente.

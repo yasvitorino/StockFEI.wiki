@@ -47,7 +47,11 @@
 * [DS Market| UC003 Perfil do Investidor](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC003-Perfil-do-Investidor)
 * [DS Market| UC004 Manutenção de Carteira](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC004-Manuten%C3%A7%C3%A3o-de-Carteira)
 * [DS Market| UC005 Manutenção da Conta Corrente](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC005-Maniten%C3%A7%C3%A3o-Conta-Corrente)
-
+* [DS Market| UC006 Criação Ordem de Compra](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC006-Cria%C3%A7%C3%A3o-Ordem-de-Compra)
+* [DS Market| UC007 Criação Ordem de Venda](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC007-Cria%C3%A7%C3%A3o-Ordem-de-Venda)
+* [DS Market| UC008 Relatório Pregão](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC008-Relat%C3%B3rio-Preg%C3%A3o)
+* [DS Market| UC009 Relatório de Ativos](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC009-Relat%C3%B3rio-de-Ativos)
+* [DS Market| UC010 Relatório de Posição](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC010-Relat%C3%B3rio-de-Posi%C3%A7%C3%A3o)
 
 **Diagramas de Sequência**
 * [DS DealBroker | UC001 Verificar Conta](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC001-Verificar-Conta)

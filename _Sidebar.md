@@ -9,7 +9,7 @@
 * [Classes](https://github.com/yasvitorino/StockFEI/wiki/Classes)
 
 **Especificações Market**
-* [Especificação Market | UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC001-Abertura-de-Contas)
+* [Especificação Market | UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC001-Abertura-de-Contas)
 * [Especificação Market | UC002 Autentica Usuário
 ](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-Market-%7C-UC002-Autentica-Usu%C3%A1rio)
 * [Especificação Market | UC003 Perfil do Investidor
@@ -42,7 +42,7 @@
 * [Especificação DealBroker | UC010 Recebe Ordem de Venda](https://github.com/yasvitorino/StockFEI/wiki/Especifica%C3%A7%C3%A3o-DealBroker-%7C-UC010-Recebe-Ordem-de-Venda)
 
 **Diagramas de Sequência Market**
-* [DS Market| UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-DealBroker-%7C-UC001-Verificar-Conta)
+* [DS Market| UC001 Abertura de Contas](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC001-Abertura-de-Contas)
 * [DS Market| UC002 Autentica Usuário](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC002-Autentica-Usu%C3%A1rio)
 * [DS Market| UC003 Perfil do Investidor](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC003-Perfil-do-Investidor)
 * [DS Market| UC004 Manutenção de Carteira](https://github.com/yasvitorino/StockFEI/wiki/Diagrama-de-Sequ%C3%AAncia-Market-%7C-UC004-Manuten%C3%A7%C3%A3o-de-Carteira)

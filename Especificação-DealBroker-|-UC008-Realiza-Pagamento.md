@@ -33,4 +33,7 @@
 
 **Fluxo de Exceção**
 <pre>
+8b.  O sistema reprova o pagamento.
+8b1. O sistema notifica ao cliente o motivo do pagamento não ter sido concluido com sucesso.
+8b2. O cliente seleciona novo modo de pagamento.
 </pre>
